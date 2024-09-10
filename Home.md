@@ -24,7 +24,7 @@ powershell
 Copy code
 # IDM Activation Script Tutorial:
 Follow the on-screen instructions below ⬇️
-### Step: 1 (Install IDM First)
+### Step: 1 (Install [IDM](https://mirror2.internetdownloadmanager.com/idman642build21.exe?v=lt&filename=idman642build21.exe) First)
 ![image](https://github.com/user-attachments/assets/af3ccd02-5906-4deb-a353-92f462900d98)
 ### Step: 2 (Run the CMD as Administrator)
 ![image](https://github.com/user-attachments/assets/0d938a63-d127-4ce7-9089-4649327c29d8)
