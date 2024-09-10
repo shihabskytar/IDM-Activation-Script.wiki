@@ -22,7 +22,7 @@ Copy and paste the following code into PowerShell:
 
 powershell
 Copy code
-# IDM Activation Script code here
+# IDM Activation Script Tutorial:
 Follow the on-screen instructions below ⬇️
 ### Step: 1 (Install IDM First)
 ![image](https://github.com/user-attachments/assets/af3ccd02-5906-4deb-a353-92f462900d98)
