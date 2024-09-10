@@ -38,14 +38,14 @@ Follow the on-screen instructions below ⬇️
 ![image](https://github.com/user-attachments/assets/ad7439c5-7f90-4116-ba23-893cc274a991)
 
 # ⚙️ Advanced Usage
-1. 1. Run with the /act parameter for unattended activation.
-1. 1. Use the /res parameter to reset IDM activation.
-1. 1. Enable silent mode with the /s parameter.
+➡️ Run with the /act parameter for unattended activation.
+➡️ Use the /res parameter to reset IDM activation.
+➡️ Enable silent mode with the /s parameter.
 # 🛠️ Troubleshooting
-Uninstall any previous activators and IDM from Control Panel.
-Download and install the latest IDM setup.
-Disable Windows Firewall and Antivirus real-time protection temporarily if needed.
-Contact for further assistance if issues persist.
+* Uninstall any previous activators and IDM from Control Panel.
+* Download and install the latest IDM setup.
+* Disable Windows Firewall and Antivirus real-time protection temporarily if needed.
+* Contact for further assistance if issues persist.
 
 # 👥 Contributors
 
