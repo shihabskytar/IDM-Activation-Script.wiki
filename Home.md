@@ -23,7 +23,19 @@ Copy and paste the following code into PowerShell:
 powershell
 Copy code
 # IDM Activation Script code here
-Follow the on-screen instructions.
+Follow the on-screen instructions below ⬇️
+### Step: 1 (Install IDM First)
+![image](https://github.com/user-attachments/assets/af3ccd02-5906-4deb-a353-92f462900d98)
+### Step: 2 (Run the CMD as Administrator)
+![image](https://github.com/user-attachments/assets/0d938a63-d127-4ce7-9089-4649327c29d8)
+### Step: 3 (Choose option [1] to Activate or [2] to Freeze Trial Nag Screen)
+![image](https://github.com/user-attachments/assets/a2f13164-5e4f-48ec-a395-8f7fc21fc758)
+### Step: 4 (If [1] is selected press [9] to Force Activation process will begin...)
+![image](https://github.com/user-attachments/assets/d81b8733-cff2-4c49-907e-d9b48398a3d6)
+### Step: 5 (If [2] is selected the freezing process will begin and download several demo test file to re-check if IDM working or NOT!)
+![image](https://github.com/user-attachments/assets/dace0438-0f50-4995-b59b-0196ac723b34)
+### Step: 6 (Boylah! You did it.. 🐈)
+![image](https://github.com/user-attachments/assets/ad7439c5-7f90-4116-ba23-893cc274a991)
 
 # ⚙️ Advanced Usage
 Customize IDM License Info by editing line 5 in the script file.
@@ -46,7 +58,8 @@ Contact for further assistance if issues persist.
 | **AveYo aka @BAU** | Provided snippet for setting registry ownership and permissions.                    |
 | **abbodi1406**   | Provided batch script tricks and help.                                                 |
 | **dbenham**      | Set buffer height independently of window height.                                      |
-🌐 Additional Resources
+
+##🌐 Additional Resources
 For more details, visit: [www.shihabskytar.com](https://www.shihabskytar.com/) 🔗
 
 # Changelog
