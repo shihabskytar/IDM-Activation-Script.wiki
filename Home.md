@@ -61,7 +61,7 @@ Follow the on-screen instructions below ⬇️
 # 🌐 Additional Resources
 For more details, visit: [www.shihabskytar.com](https://www.shihabskytar.com/) 🔗
 
-# Changelog
+# 🪲 Changelog
 
 | Version | Date       | Changes                                                                                                             |
 |---------|------------|---------------------------------------------------------------------------------------------------------------------|
