@@ -32,7 +32,7 @@ Follow the on-screen instructions below ⬇️
 ![image](https://github.com/user-attachments/assets/a2f13164-5e4f-48ec-a395-8f7fc21fc758)
 ### Step: 4 (If [1] is selected press [9] to Force Activation process will begin...)
 ![image](https://github.com/user-attachments/assets/d81b8733-cff2-4c49-907e-d9b48398a3d6)
-### Step: 5 (If [2] is selected the freezing process will begin and download several demo test file to re-check if IDM working or NOT!)
+### Step: 5 (If [2] is selected the freezing process will begin and download several demo test file to re-check if IDM is working or Not !!🐞)
 ![image](https://github.com/user-attachments/assets/dace0438-0f50-4995-b59b-0196ac723b34)
 ### Step: 6 (Boylah! You did it.. 🐈)
 ![image](https://github.com/user-attachments/assets/ad7439c5-7f90-4116-ba23-893cc274a991)
