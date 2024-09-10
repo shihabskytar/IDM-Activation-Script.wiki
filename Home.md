@@ -59,7 +59,7 @@ Contact for further assistance if issues persist.
 | **abbodi1406**   | Provided batch script tricks and help.                                                 |
 | **dbenham**      | Set buffer height independently of window height.                                      |
 
-##🌐 Additional Resources
+# 🌐 Additional Resources
 For more details, visit: [www.shihabskytar.com](https://www.shihabskytar.com/) 🔗
 
 # Changelog
